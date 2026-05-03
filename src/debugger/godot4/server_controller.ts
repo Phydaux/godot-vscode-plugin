@@ -28,7 +28,7 @@ import { VariablesManager } from "./variables/variables_manager";
 const log = createLogger("debugger.controller", { output: "Godot Debugger" });
 const socketLog = createLogger("debugger.socket");
 //initialize bbcodeParser and set default output color to grey
-const bbcodeParser = new BBCodeToAnsi("\u001b[38;2;211;211;211m");
+const bbcodeParser = new BBCodeToAnsi("\u001b[0m");
 
 class Command {
 	public command = "";
